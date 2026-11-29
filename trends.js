@@ -1,11 +1,11 @@
 // Genereret af trends_sync.py — danske Google Trends-data.
 // Kør 'py trends_sync.py' for at opdatere (fx ugentligt).
 const TRENDS_DATA = {
- "genereret": "2026-11-22T06:45:02.090722+00:00",
+ "genereret": "2026-11-29T07:23:23.836418+00:00",
  "kilde": "Google Trends (geo=DK, today 12-m)",
  "farver": {
-  "Mat sort": 1.0,
-  "Børstet sort krom": 1.0,
+  "Mat sort": 1.5,
+  "Børstet sort krom": 1.5,
   "Guld & messing": 1.0,
   "Mat hvid": 1.0,
   "Hvid": 1.0,
@@ -13,45 +13,45 @@ const TRENDS_DATA = {
   "Børstet krom": 1.0
  },
  "maerker": {
-  "Hansgrohe": 0.788,
-  "AXOR": 0.788,
+  "Hansgrohe": 0.815,
+  "AXOR": 0.815,
   "Grohe": 1.5,
-  "Geberit": 1.263,
-  "Duravit": 0.746,
+  "Geberit": 1.209,
+  "Duravit": 0.828,
   "Burgbad": 1.0
  },
  "kategorier": {
   "armaturer": 1.0,
   "badekar": 1.0,
-  "keramik": 1.176,
-  "brusekabiner": 1.447,
-  "brusekar": 1.447,
-  "badmoebler": 1.032,
-  "koekkenarmatur": 0.765,
-  "koekkentilbehoer": 0.765,
+  "keramik": 1.27,
+  "brusekabiner": 1.444,
+  "brusekar": 1.444,
+  "badmoebler": 1.001,
+  "koekkenarmatur": 0.812,
+  "koekkentilbehoer": 0.812,
   "accessoires": 1.5,
   "oevrigt-bad": 1.0
  },
  "soegeord": {
   "hansgrohe": {
-   "momentum": 0.865,
-   "niveau": 0.673,
-   "boost": 0.788
+   "momentum": 0.905,
+   "niveau": 0.68,
+   "boost": 0.815
   },
   "grohe": {
-   "momentum": 0.945,
-   "niveau": 2.421,
+   "momentum": 1.002,
+   "niveau": 2.498,
    "boost": 1.5
   },
   "geberit": {
-   "momentum": 1.083,
-   "niveau": 1.533,
-   "boost": 1.263
+   "momentum": 1.058,
+   "niveau": 1.435,
+   "boost": 1.209
   },
   "duravit": {
-   "momentum": 0.995,
-   "niveau": 0.373,
-   "boost": 0.746
+   "momentum": 1.122,
+   "niveau": 0.387,
+   "boost": 0.828
   },
   "burgbad": {
    "momentum": 0.5,
@@ -64,58 +64,58 @@ const TRENDS_DATA = {
    "boost": 1.0
   },
   "fritstående badekar": {
-   "momentum": 0.621,
-   "niveau": 0.031,
+   "momentum": 0.82,
+   "niveau": 0.036,
    "boost": 1.0
   },
   "væghængt toilet": {
-   "momentum": 0.963,
-   "niveau": 1.495,
-   "boost": 1.176
+   "momentum": 1.055,
+   "niveau": 1.592,
+   "boost": 1.27
   },
   "brusekabine": {
-   "momentum": 0.949,
-   "niveau": 2.194,
-   "boost": 1.447
+   "momentum": 0.964,
+   "niveau": 2.163,
+   "boost": 1.444
   },
   "badeværelsesmøbler": {
-   "momentum": 0.867,
-   "niveau": 1.279,
-   "boost": 1.032
+   "momentum": 0.861,
+   "niveau": 1.21,
+   "boost": 1.001
   },
   "køkkenarmatur": {
-   "momentum": 1.058,
-   "niveau": 0.326,
-   "boost": 0.765
+   "momentum": 1.114,
+   "niveau": 0.359,
+   "boost": 0.812
   },
   "håndvask": {
-   "momentum": 1.011,
-   "niveau": 2.576,
+   "momentum": 0.994,
+   "niveau": 2.621,
    "boost": 1.5
   },
   "bruseslange": {
-   "momentum": 1.373,
-   "niveau": 0.098,
+   "momentum": 0.977,
+   "niveau": 0.019,
    "boost": 1.0
   },
   "sort vandhane": {
-   "momentum": 1.095,
-   "niveau": 2.172,
-   "boost": 1.0
+   "momentum": 0.936,
+   "niveau": 2.353,
+   "boost": 1.5
   },
   "guld vandhane": {
    "momentum": 1.6,
-   "niveau": 0.69,
+   "niveau": 0.471,
    "boost": 1.0
   },
   "hvid vandhane": {
    "momentum": 1.6,
-   "niveau": 0.414,
+   "niveau": 0.5,
    "boost": 1.0
   },
   "krom vandhane": {
-   "momentum": 1.6,
-   "niveau": 0.724,
+   "momentum": 0.885,
+   "niveau": 0.676,
    "boost": 1.0
   }
  }
